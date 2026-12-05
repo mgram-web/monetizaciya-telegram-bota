@@ -100,17 +100,17 @@ await gate.show_ad(message)  # показ рекламы после полезн
 
 ## На других языках
 
-🇬🇧 [English](https://github.com/mgram-web/telegram-bot-monetization) · 🇪🇸 [Español](https://github.com/mgram-web/monetizar-bot-telegram) · 🇧🇷 [Português](https://github.com/mgram-web/ganhar-dinheiro-bot-telegram) · 🇮🇩 [Bahasa Indonesia](https://github.com/mgram-web/monetisasi-bot-telegram) · 🇹🇷 [Türkçe](https://github.com/mgram-web/telegram-bot-para-kazanma)
+[English](https://github.com/mgram-web/telegram-bot-monetization) &nbsp;·&nbsp; [Español](https://github.com/mgram-web/monetizar-bot-telegram) &nbsp;·&nbsp; [Português](https://github.com/mgram-web/ganhar-dinheiro-bot-telegram) &nbsp;·&nbsp; [Bahasa Indonesia](https://github.com/mgram-web/monetisasi-bot-telegram) &nbsp;·&nbsp; [Türkçe](https://github.com/mgram-web/telegram-bot-para-kazanma)
 
 ## Контакты
 
 | | |
 |---|---|
-| 🤖 Бот | [@mgram](https://t.me/mgram?start=gh_r_ru_contacts) |
-| ✉️ Поддержка | [support@mgram.biz](mailto:support@mgram.biz) |
-| 🌐 Сайт | [mgram.biz](https://mgram.biz/?utm_source=github&utm_medium=monetizaciya-telegram-bota&utm_campaign=ru&utm_content=contacts) |
-| 📚 Документация API | [api.mgram.biz](https://api.mgram.biz/?utm_source=github&utm_medium=monetizaciya-telegram-bota&utm_campaign=ru&utm_content=contacts) · [OpenAPI](https://mgram.biz/openapi.json) |
-| 🐍 Python SDK | [mgram-sdk](https://github.com/mgram-web/mgram-sdk) |
-| 📢 | [@mgram_channel](https://t.me/mgram_channel) · [@mgram_chat](https://t.me/mgram_chat) |
+| Бот | [@mgram](https://t.me/mgram?start=gh_r_ru_contacts) |
+| Поддержка | [support@mgram.biz](mailto:support@mgram.biz) |
+| Сайт | [mgram.biz](https://mgram.biz/?utm_source=github&utm_medium=monetizaciya-telegram-bota&utm_campaign=ru&utm_content=contacts) |
+| Документация API | [api.mgram.biz](https://api.mgram.biz/?utm_source=github&utm_medium=monetizaciya-telegram-bota&utm_campaign=ru&utm_content=contacts) · [OpenAPI](https://mgram.biz/openapi.json) |
+| Python SDK | [mgram-sdk](https://github.com/mgram-web/mgram-sdk) |
+| Telegram | [@mgram_channel](https://t.me/mgram_channel) · [@mgram_chat](https://t.me/mgram_chat) |
 
 <sub>MIT © MGRAM</sub>
