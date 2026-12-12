@@ -10,7 +10,8 @@ from mgram_gate import MgramClient, MgramGate
 
 bot = Bot(os.environ["BOT_TOKEN"])
 dp = Dispatcher()
-mgram = MgramClient(os.environ["MGRAM_API_KEY"])  # ключ: @mgram → статистика бота → Настройки → API доступ
+# ключ: @mgram → Мои ресурсы → бот → Задания API пользователям бота → Ключ API заданий и документация
+mgram = MgramClient(os.environ["MGRAM_API_KEY"])
 gate = MgramGate(mgram)
 gate.setup(dp)  # задания спонсоров перед ответом
 
